@@ -3,18 +3,43 @@
  "big_font": "fonts/Lalezar-Regular.ttf",
  "big_font_weight": null,
  "big_width": 0.85,
- "big_color": [255, 255, 255],
+ "big_color": [
+  255,
+  255,
+  255
+ ],
  "head_overlap": 0.6,
  "min_cover": 0.15,
  "big_top": null,
  "cap_font": "fonts/Cairo.ttf",
  "cap_weight": "Bold",
- "cap_size": 0.07,
+ "cap_size": 0.085,
  "cap_gap": 24,
- "cap_y": null,
+ "cap_y": 742,
  "shadow_offset": 3,
  "shadow_blur": 6,
- "shadow_opacity": 0.75,
- "groups": [[0], [1], [3, 4], [5, 6, 7], [8, 9]],
- "still_frame": 230
+ "shadow_opacity": 0.85,
+ "groups": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ]
+ ],
+ "still_frame": 175,
+ "big_end_frame": 197
 }

@@ -96,7 +96,7 @@ def caption_layer(t):
 
 def render(i):
     img = frame(i)
-    if i >= F0:
+    if F0 <= i <= C.get("big_end_frame", 10**9):
         m = word_mask(i - F0)[..., None]
         person = alpha(i)[..., None]
         img = img * (1 - m * (1 - person)) + color * m * (1 - person)
