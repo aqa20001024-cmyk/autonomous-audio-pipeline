@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 cd "$(dirname "$0")/.."
-export U2NET_HOME="$PWD/models/rembg" HF_HOME="$PWD/models/hf" XDG_CACHE_HOME="$PWD/models/cache" PIP_CACHE_DIR="$PWD/models/pipcache"
+export U2NET_HOME="$PWD/models/rembg" HF_HOME="$PWD/models/hf" XDG_CACHE_HOME="$PWD/models/cache" PIP_CACHE_DIR="$PWD/models/pipcache" HF_HUB_DISABLE_XET=1
 echo "[1/4] python env"; [ -x .venv/bin/python ] || python3 -m venv .venv
 .venv/bin/pip install -q --upgrade pip
 .venv/bin/pip install -q faster-whisper "rembg[cpu]" pillow numpy
