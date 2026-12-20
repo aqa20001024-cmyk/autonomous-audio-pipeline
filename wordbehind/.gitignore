@@ -1,0 +1,6 @@
+.venv/
+models/
+logs/
+input/
+output/
+work/
